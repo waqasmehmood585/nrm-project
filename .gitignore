@@ -1,0 +1,8 @@
+.idea/
+target/
+/bin/
+.classpath
+.project
+nrmAutomation.iml
+.settings/org.eclipse.core.resources.prefs
+.settings/org.eclipse.jdt.core.prefs

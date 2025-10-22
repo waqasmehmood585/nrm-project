@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Your Suite Name" verbose="2" parallel="classes" thread-count="3" data-provider-thread-count="3">
+
+	<!--<listeners>
+		<listener class-name = "listners.ExtentReportListner"/>
+	</listeners>-->
+
+	<test name="TestNG Suite" preserve-order="true">
+		<classes>
+		<class name="Runner.nrmSmoke"></class>
+<!--		<class name="Runner.Login"></class>-->
+<!--		<class name="Runner.Login2"></class>-->
+		</classes>
+	</test>
+</suite>
